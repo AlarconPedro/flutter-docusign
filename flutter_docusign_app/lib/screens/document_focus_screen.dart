@@ -1,4 +1,5 @@
 import 'dart:typed_data';
+import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:pdfx/pdfx.dart' as px;
@@ -45,7 +46,7 @@ class _DocumentFocusScreenState extends State<DocumentFocusScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       body: _loading
-          ? const Center(child: CircularProgressIndicator())
+          ? const Center(child: CupertinoActivityIndicator())
           : Stack(
               children: [
                 if (_bytes != null && _controller != null)

@@ -14,7 +14,7 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: ThemeData(primarySwatch: Colors.blue),
       home: HomeScreen(),
-      routes: <String, WidgetBuilder>{
+      routes: {
         DocumentFocusScreen.routeName: (_) => const DocumentFocusScreen(),
       },
     );
